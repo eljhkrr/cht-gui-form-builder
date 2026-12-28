@@ -5,6 +5,8 @@ You write the questions, try the form on a phone preview, and download files tha
 
 ![The question editor, with a phone preview beside it](docs/screenshot.png)
 
+**[Open the form builder](https://eljhkrr.github.io/cht-gui-form-builder/)**. There is nothing to install and no account to make.
+
 ## Making a form
 
 1. **About.** Name the form and say who it is for: a person, a place, or something else. You can limit it by sex and age.
@@ -35,6 +37,9 @@ npm run dev
 
 `npm run build` makes a single file, `dist/index.html`, that is the whole app. Put it on any web server, or share the
 file and open it by double-clicking. It works offline.
+
+Every change to `main` that passes the checks is published to the link above. In a fork, first set
+**Settings > Pages > Source** to **GitHub Actions**.
 
 ## Installing a form in CHT
 
